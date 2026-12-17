@@ -1,0 +1,52 @@
+:root {
+  /* Base (unchanged) */
+  --bg:            #F7F5F0;
+  --surface:       #FFFFFF;
+  --border:        #DDD8CE;
+  --text:          #2B2D2A;
+  --text-muted:    #5F635C;
+
+  /* Brand: calm blue-teal + warm orange (distinct for red-green CVD) */
+  --primary:       #2F5F7A;
+  --primary-hover: #244A60;
+  --primary-soft:  #E1EBF1;
+  --accent:        #A8521A;
+
+  /* SOAP sections: Okabe-Ito colors, designed to be colorblind-safe */
+  --soap-s:        #0072B2;  /* blue */
+  --soap-o:        #E69F00;  /* orange */
+  --soap-a:        #009E73;  /* bluish green */
+  --soap-p:        #CC79A7;  /* reddish purple */
+
+  /* Status: each one differs in lightness, and gets an icon too */
+  --danger:        #9E1B14;  /* dark, so it reads as "heavy" even without red */
+  --danger-soft:   #FBE9E7;
+  --warning:       #8A6100;
+  --warning-soft:  #FFF4DB;
+  --success:       #1F5FA8;  /* blue instead of green */
+
+  /* Pain map: one hue, light → dark, so the order shows as brightness */
+  --pain-1:        #FBE3CF;
+  --pain-2:        #F0A868;
+  --pain-3:        #C4621C;
+  --pain-4:        #6E3008;
+}
+
+
+.main{
+  background-color: var(--bg);
+  padding: 1.5rem;
+}
+
+.header-top{
+  color: var(--primary);
+  background-color: #0072B2;
+  padding: 3.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-name{
+  color: var(--text-muted);
+  font-size:2rem;
+}

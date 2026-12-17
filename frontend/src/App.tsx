@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router';
-import SoapNote from "./pages/SoapNote";
+import SoapNote from "./pages/QuickCapture";
 
 
 const App = () => {
